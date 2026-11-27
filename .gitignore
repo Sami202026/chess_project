@@ -1,0 +1,5 @@
+jeu_echecs
+*.o
+*.out
+.DS_Store
+*.save
